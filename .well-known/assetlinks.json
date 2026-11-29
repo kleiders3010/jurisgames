@@ -59,7 +59,8 @@
       "namespace": "android_app",
       "package_name": "com.jurisgames.hoy",
       "sha256_cert_fingerprints": [
-        "1F:1B:C1:66:65:8C:D1:50:87:AA:4C:7C:C3:DB:42:5E:37:1A:EE:07:A9:C9:97:D5:7E:1B:29:D1:C4:09:7C:5E"
+        "1F:1B:C1:66:65:8C:D1:50:87:AA:4C:7C:C3:DB:42:5E:37:1A:EE:07:A9:C9:97:D5:7E:1B:29:D1:C4:09:7C:5E",
+        "A5:C1:59:DD:B5:1C:F9:66:1D:AC:CA:6A:1C:4D:02:1A:6C:8C:9C:B3:67:CA:96:FA:F3:A1:C8:63:FD:E6:96:EA"
       ]
     }
   }
