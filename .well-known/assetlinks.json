@@ -98,7 +98,8 @@
       "namespace": "android_app",
       "package_name": "com.jurisgames.cosas",
       "sha256_cert_fingerprints": [
-        "1F:1B:C1:66:65:8C:D1:50:87:AA:4C:7C:C3:DB:42:5E:37:1A:EE:07:A9:C9:97:D5:7E:1B:29:D1:C4:09:7C:5E"
+        "1F:1B:C1:66:65:8C:D1:50:87:AA:4C:7C:C3:DB:42:5E:37:1A:EE:07:A9:C9:97:D5:7E:1B:29:D1:C4:09:7C:5E",
+        "30:71:62:CD:F8:33:26:73:07:CA:7E:3A:87:89:C4:A4:1A:18:00:7A:88:88:A8:58:22:FD:38:0A:0F:26:10:F9"
       ]
     }
   }
