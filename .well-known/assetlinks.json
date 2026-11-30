@@ -89,5 +89,17 @@
         "85:CF:7C:7E:2B:A7:7E:84:81:81:AF:21:44:52:5C:DB:C1:38:E0:85:F2:25:9D:59:99:47:73:5F:C2:CF:CE:EE"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jurisgames.cosas",
+      "sha256_cert_fingerprints": [
+        "1F:1B:C1:66:65:8C:D1:50:87:AA:4C:7C:C3:DB:42:5E:37:1A:EE:07:A9:C9:97:D5:7E:1B:29:D1:C4:09:7C:5E"
+      ]
+    }
   }
 ]
