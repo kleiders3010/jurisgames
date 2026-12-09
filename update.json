@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "serial": 2026120802,
+  "serial": 2026120902,
   "apps": {
     "tasks": {
       "version_name": "1.0.14",
@@ -55,15 +55,15 @@
       }
     },
     "hoy": {
-      "version_name": "1.0.4",
-      "version_code": 5,
-      "released": "2026-12-08",
+      "version_name": "1.0.5",
+      "version_code": 6,
+      "released": "2026-12-09",
       "android": {
-        "apk": "https://github.com/kleiders3010/jurisgames/releases/tag/hoy-v1.0.4",
+        "apk": "https://github.com/kleiders3010/jurisgames/releases/tag/hoy-v1.0.5",
         "play_held": "1.0.4"
       },
       "desktop": {
-        "windows": "https://github.com/kleiders3010/jurisgames/releases/tag/hoy-v1.0.4",
+        "windows": "https://github.com/kleiders3010/jurisgames/releases/tag/hoy-v1.0.5",
         "linux": "https://github.com/kleiders3010/jurisgames/releases"
       }
     },
