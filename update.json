@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "serial": 2026121304,
+  "serial": 2026121306,
   "apps": {
     "tasks": {
       "version_name": "1.0.14",
@@ -94,15 +94,15 @@
       }
     },
     "cosas": {
-      "version_name": "1.0.3",
-      "version_code": 4,
-      "released": "2026-12-02",
+      "version_name": "1.0.4",
+      "version_code": 5,
+      "released": "2026-12-13",
       "android": {
-        "apk": "https://github.com/kleiders3010/jurisgames/releases/tag/cosas-v1.0.3",
-        "play": "https://play.google.com/store/apps/details?id=com.jurisgames.cosas"
+        "apk": "https://github.com/kleiders3010/jurisgames/releases/tag/cosas-v1.0.4",
+        "play_held": "1.0.4"
       },
       "desktop": {
-        "windows": "https://github.com/kleiders3010/jurisgames/releases/tag/cosas-v1.0.3",
+        "windows": "https://github.com/kleiders3010/jurisgames/releases/tag/cosas-v1.0.4",
         "linux": "https://github.com/kleiders3010/jurisgames/releases"
       }
     }
